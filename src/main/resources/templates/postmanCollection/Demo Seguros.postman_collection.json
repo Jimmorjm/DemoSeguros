@@ -1,0 +1,64 @@
+{
+  "info": {
+    "_postman_id": "35a97e72-68f6-4b56-b5aa-9549afe855e2",
+    "name": "Demo Seguros",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "48794032",
+    "_collection_link": "https://go.postman.co/collection/48794032-35a97e72-68f6-4b56-b5aa-9549afe855e2?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "demo-seguros-consulta",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/demo-seguros-consulta?idSeguro=1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "demo-seguros-consulta"
+          ],
+          "query": [
+            {
+              "key": "idSeguro",
+              "value": "1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "demo-clientes-valida",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"idSeguro\": 3,\r\n  \"cliente\": {\r\n    \"nombre\": \"Ana Sofía Martínez López\",\r\n    \"direccion\": \"Av. Insurgentes Sur 1450, Col. Actipan, CDMX\",\r\n    \"fechaNacimiento\": \"14-05-1992\",\r\n    \"genero\": \"F\"\r\n  }\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/demo-clientes-valida",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "demo-clientes-valida"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
